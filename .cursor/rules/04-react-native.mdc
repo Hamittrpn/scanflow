@@ -1,0 +1,14 @@
+---
+description: React Native and Expo rules
+alwaysApply: true
+---
+
+React Native rules:
+
+- Use functional components only.
+- Prefer hooks over class-based patterns.
+- Keep components platform-safe.
+- Use Expo-first solutions unless native customization is truly required.
+- Optimize FlatList usage for large lists.
+- Avoid unnecessary re-renders.
+- Do not put complex business logic directly inside JSX.

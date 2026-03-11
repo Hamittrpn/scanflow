@@ -1,0 +1,13 @@
+---
+description: TypeScript strict rules
+alwaysApply: true
+---
+
+TypeScript rules:
+
+- Use strict typing everywhere.
+- Avoid `any` and unsafe casts.
+- Prefer type inference when it improves readability.
+- Use explicit types for public APIs, hooks, and reusable utilities.
+- Prefer union types, discriminated unions, and utility types over loose objects.
+- Model API responses and domain models separately when needed.

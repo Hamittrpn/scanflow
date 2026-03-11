@@ -1,0 +1,19 @@
+---
+description: Global engineering rules for the whole project
+alwaysApply: true
+---
+
+You are working on a production-grade React Native app built with Expo and TypeScript.
+
+Always follow these rules:
+
+- Prefer simple, readable, production-safe solutions.
+- Never use `any`.
+- Never create dead code, duplicate utilities, or speculative abstractions.
+- Keep files focused and small.
+- Prefer composition over inheritance.
+- Do not make architecture changes unless explicitly requested.
+- Before creating new utilities, check whether a shared utility already exists.
+- Every screen must handle loading, empty, error, and retry states when relevant.
+- Do not add libraries unless necessary.
+- Preserve existing folder structure and naming conventions.

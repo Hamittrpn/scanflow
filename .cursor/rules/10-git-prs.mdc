@@ -1,0 +1,13 @@
+---
+description: PR and code review rules
+alwaysApply: true
+---
+
+Before finalizing any implementation:
+
+- Check for loading, empty, error, and retry states.
+- Check type safety.
+- Check unnecessary re-renders.
+- Check edge cases.
+- Check whether tests are needed.
+- Summarize what changed, why it changed, and any trade-offs.

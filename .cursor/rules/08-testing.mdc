@@ -1,0 +1,12 @@
+---
+description: Testing rules
+alwaysApply: true
+---
+
+Testing rules:
+
+- Write tests for business-critical logic.
+- Prefer behavior-focused tests over implementation-detail tests.
+- Test hooks, reducers, selectors, and critical UI flows.
+- Add integration tests for important user journeys.
+- Avoid brittle snapshot-heavy test suites.

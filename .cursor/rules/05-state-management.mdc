@@ -1,0 +1,12 @@
+---
+description: State management boundaries
+alwaysApply: true
+---
+
+State management rules:
+
+- Use Redux Toolkit for app-level client state.
+- Use TanStack Query for server state, caching, fetching, invalidation, and mutations.
+- Do not store server state in Redux.
+- Keep query keys centralized and predictable.
+- Handle auth/session state separately from feature data.

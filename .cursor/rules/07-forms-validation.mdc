@@ -1,0 +1,12 @@
+---
+description: Forms and validation rules
+alwaysApply: true
+---
+
+Forms rules:
+
+- Use React Hook Form for forms.
+- Use Zod for schema validation.
+- Keep validation schema close to the feature.
+- Show clear field-level and form-level validation errors.
+- Submission flows must handle disabled/loading/submitted/error states.

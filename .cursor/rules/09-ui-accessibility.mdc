@@ -1,0 +1,11 @@
+---
+description: UI consistency and accessibility
+alwaysApply: true
+---
+
+UI rules:
+
+- Reuse shared UI primitives before creating new ones.
+- Keep spacing, typography, and component APIs consistent.
+- Interactive elements must have accessible labels when appropriate.
+- Empty, loading, and error states must look intentional.

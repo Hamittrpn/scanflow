@@ -1,0 +1,13 @@
+---
+description: API and TanStack Query rules
+alwaysApply: true
+---
+
+API rules:
+
+- Use a centralized API client.
+- Normalize and map API errors to user-friendly domain errors.
+- Every query and mutation must have a clear loading and error strategy.
+- Prefer custom hooks for queries and mutations.
+- Keep query keys stable and descriptive.
+- Never call APIs directly inside screen components if a feature hook can own that logic.

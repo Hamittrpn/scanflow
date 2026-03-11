@@ -1,0 +1,13 @@
+---
+description: Feature-based architecture rules
+alwaysApply: true
+---
+
+Architecture rules:
+
+- Use feature-based folder structure.
+- Keep business logic inside features, not inside shared UI.
+- Shared folder is only for reusable primitives, generic hooks, utilities, constants, and types.
+- Do not import across features unless explicitly allowed.
+- API clients, hooks, types, and screens must stay inside their feature unless truly shared.
+- Prefer container + presentational separation when screen logic grows.
